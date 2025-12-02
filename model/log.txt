@@ -1,0 +1,1 @@
+[2025-04-28 10:31:49] LPN ID: 321000000001900003 | Update Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table 'SHERA_PHI.dbo.sf_lpnbarcode', column 'lpnmdoc'. Truncated value: 'LPN1234567'.
